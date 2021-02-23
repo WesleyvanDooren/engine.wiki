@@ -7,7 +7,7 @@
 <!-- Place this tag where you want the button to render. -->
 <a class="github-button" href="https://github.com/dema-trading-ai/engine" data-icon="octicon-star" data-size="large" aria-label="Star dema-trading-ai/engine on GitHub">Star</a>
 <!-- Place this tag where you want the button to render. -->
-<a class="github-button" href="https://github.com/dema-trading-ai/engine/Fork" data-icon="octicon-repo-forked" data-size="large" aria-label="Fork dema-trading-ai/engine on GitHub">Fork</a>
+<a class="github-button" href="https://github.com/dema-trading-ai/engine/fork" data-icon="octicon-repo-forked" data-size="large" aria-label="Fork dema-trading-ai/engine on GitHub">Fork</a>
 <!-- Place this tag where you want the button to render. -->
 <a class="github-button" href="https://github.com/dema-trading-ai/engine/archive/stable.zip" data-icon="octicon-cloud-download" data-size="large" aria-label="Download dema-trading-ai/engine on GitHub">Download</a>
 <!-- Place this tag where you want the button to render. -->
