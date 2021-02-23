@@ -22,7 +22,7 @@ The DEMA-trading engine is an open source backtesting engine for trading as a pa
 
 ***
 
-# Requirements
+## Requirements
 
 Running the backtesting engine is simple and can be done by anyone! The installation itself can be done within a few seconds by following the following steps. 
 
@@ -31,3 +31,6 @@ Running the backtesting engine is simple and can be done by anyone! The installa
 3. A code editor such as [Pycharm](https://www.jetbrains.com/pycharm/) or [VSCode](https://code.visualstudio.com).
 4. Install the TA-Lib dependencies([follow the instructions given underneath the dependencies header.](https://github.com/mrjbq7/ta-lib Installation))
 5. As previously mentioned, a tiny bit of Python knowledge!
+
+## Running the engine.
+
