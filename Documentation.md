@@ -41,3 +41,24 @@ Docker is an open platform for developing, shipping, and running applications. D
 
 ## Running the engine.
 
+### Running without Docker
+
+First run:
+
+`pip install -r requirements.txt`
+
+After installing, you can run the backtesting module:
+
+`python3 main.py`
+
+### Running with Docker (Docker is a must if using an Apple system with the Apple Silicon M1 chip or else it won't work).
+
+First run:
+
+`docker build . -t dema-engine:alpha`
+
+To run the container:
+
+`docker run --rm dema-engine:alpha`
+
+Note: do not forget '--rm' as your Docker will keep the container if you do, which is not necessary and will cause extreme increase in memory usage.
